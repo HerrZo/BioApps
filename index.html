@@ -196,6 +196,15 @@
           iconType: "activity",
         },
         {
+          id: "chemiosmotische-theorie",
+          title: "Die chemiosmotische Theorie",
+          description:
+            "Jagendorf-Experiment (M1/B1), Thylakoidmembran-Simulation (B2) mit Elektronen- und Protonenwegen, Wellenlängen-Vergleich (680/700 nm), Abschluss-Quiz & A4-Arbeitsblatt.",
+          link: "ChemiosmotischeTheorie/index.html",
+          tag: "Biologie 13",
+          iconType: "leaf",
+        },
+        {
           id: "sanger",
           title: "Sanger-Sequenzierung",
           description:
@@ -416,6 +425,8 @@
             return `<svg class="${className}" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>`;
           case "activity":
             return `<svg class="${className}" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>`;
+          case "leaf":
+            return `<svg class="${className}" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>`;
           default:
             return `<svg class="${className}" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" /></svg>`;
         }
